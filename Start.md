@@ -1,10 +1,14 @@
 ### Install
-`composer init`
+```
+composer init
+```
 
-`composer require startie/framework`
+```
+composer require startie/framework
+```
 
 ### composer.json
-`
+```
 "autoload": {
     "classmap": [
         "backend/Components",
@@ -13,4 +17,11 @@
         "backend/Providers"
     ]
 },
-`
+```
+
+### index.php
+```
+<?php
+
+require 'backend/Config/Bootstrap/Common.php';
+```
